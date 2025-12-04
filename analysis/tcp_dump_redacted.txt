@@ -1,0 +1,48 @@
+[USER]@[HOST]-VirtualBox:~$ tcpdump -nn -r shell_traffic.pcap
+reading from file shell_traffic.pcap, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144
+Warning: interface names might be incorrect
+13:26:12.720433 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [S], seq 4277966265, win 64240, options [mss 1460,sackOK,TS val 977401951 ecr 0,nop,wscale 7], length 0
+13:26:12.721700 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [S.], seq 1526826026, ack 4277966266, win 65535, options [mss 1460,nop,wscale 8,nop,nop,sackOK], length 0
+13:26:12.721844 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [.], ack 1, win 502, length 0
+13:26:12.724527 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 1:452, ack 1, win 513, length 451
+13:26:12.724563 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [.], ack 452, win 501, length 0
+13:26:12.737122 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 1:346, ack 452, win 501, length 345
+13:26:12.777754 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 346, win 511, length 0
+13:26:19.627162 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 452:477, ack 346, win 511, length 25
+13:26:19.635546 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 346:371, ack 477, win 501, length 25
+13:26:19.675674 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 371, win 511, length 0
+13:26:21.285692 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 477:502, ack 371, win 511, length 25
+13:26:21.291619 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 371:396, ack 502, win 501, length 25
+13:26:21.331707 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 396, win 511, length 0
+13:26:23.000959 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 502:527, ack 396, win 511, length 25
+13:26:23.006913 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 396:421, ack 527, win 501, length 25
+13:26:23.048561 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 421, win 511, length 0
+13:26:24.451451 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 527:552, ack 421, win 511, length 25
+13:26:24.456855 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 421:446, ack 552, win 501, length 25
+13:26:24.499023 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 446, win 511, length 0
+13:26:26.327810 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 552:577, ack 446, win 511, length 25
+13:26:26.333640 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 446:471, ack 577, win 501, length 25
+13:26:26.374687 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 471, win 511, length 0
+13:26:27.800664 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 577:602, ack 471, win 511, length 25
+13:26:27.806273 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 471:496, ack 602, win 501, length 25
+13:26:27.847676 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 496, win 511, length 0
+13:26:29.351013 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 602:627, ack 496, win 511, length 25
+13:26:29.356899 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 496:521, ack 627, win 501, length 25
+13:26:29.398730 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 521, win 511, length 0
+13:26:31.066502 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 627:652, ack 521, win 511, length 25
+13:26:31.071956 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 521:546, ack 652, win 501, length 25
+13:26:31.114313 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 546, win 511, length 0
+13:26:32.557679 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 652:677, ack 546, win 511, length 25
+13:26:32.563713 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 546:571, ack 677, win 501, length 25
+13:26:32.604719 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 571, win 511, length 0
+13:26:34.736267 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 677:702, ack 571, win 511, length 25
+13:26:34.739214 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 571:916, ack 702, win 501, length 345
+13:26:34.785528 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 916, win 509, length 0
+13:26:37.649193 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [P.], seq 702:711, ack 916, win 509, length 9
+13:26:37.657076 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [P.], seq 916:921, ack 711, win 501, length 5
+13:26:37.701339 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 921, win 509, length 0
+13:26:48.496053 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [F.], seq 921, ack 711, win 501, length 0
+13:26:48.498604 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [.], ack 922, win 509, length 0
+13:26:51.964842 [IFACE] In  IP [SERVER_IP].4444 > [CLIENT_IP].52664: Flags [F.], seq 711, ack 922, win 509, length 0
+13:26:51.964877 [IFACE] Out IP [CLIENT_IP].52664 > [SERVER_IP].4444: Flags [.], ack 712, win 501, length 0
+[USER]@[HOST]-VirtualBox:~$ 
